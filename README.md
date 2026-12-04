@@ -3,7 +3,6 @@
 
 **Steady-RANS ($k\text{--}\omega$ SST) CFD workflow validation, open-source mesher benchmarking, and root-cause diagnosis of sharp vs. blunt leading-edge vortex aerodynamics.**
 
-📄 **[Read the Full Technical Report (PDF)](docs/SLP_24B0061.pdf)**
 
 ---
 
