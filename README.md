@@ -26,7 +26,7 @@ To isolate whether this error stemmed from the solver setup or the geometry, a t
 | AOA ($\alpha$) | Sharp LE ($R_{\text{LE}} = 0$) $C_L$ Error | Blunt LE ($0.01\text{ in}$) $C_L$ Error | Blunt LE $C_D$ Error |
 | :---: | :---: | :---: | :---: |
 | $3^\circ$ | $-42.67\%$ | $+0.12\%$ | $+7.02\%$ |
-| $12^\circ$ / $13^\circ$ | $-16.55\%$ | $0.00\%$ | $+4.24\%$ |
+| $12^\circ$ | $-16.55\%$ | $0.00\%$ | $+4.24\%$ |
 | $18^\circ$ | $-10.53\%$ | $+2.00\%$ | $+3.80\%$ |
 | $24^\circ$ | $-0.67\%$ | $+0.97\%$ | $-0.26\%$ |
 | $30^\circ$ | $+2.45\%$ | $-2.46\%$ | $-5.18\%$ |
