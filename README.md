@@ -36,7 +36,7 @@ To isolate whether this error stemmed from the solver setup or the geometry, a t
 ## 3. Flow Physics & Diagnostic Visualizations
 
 ### Vortex Breakdown Progression (Streamwise Vorticity Isosurfaces)
-*Vorticity ($\omega_x = 3000\text{ s}^{-1}$) isosurfaces at $\alpha = 18^\circ, 24^\circ,$ and $30^\circ$, illustrating primary vortex core breakdown advancing upstream toward the apex.*
+*Vorticity (Omega_x = 3000s^-1) isosurfaces at AOA = 18. 24 and 30 degrees, illustrating primary vortex core breakdown advancing upstream toward the apex.*
 ![Vortex Breakdown](images/vortex_breakdown.png)
 
 ### Sharp-Edge Suction-Peak Diagnosis ($C_p$ at $x/c = 0.40, 0.60$)
