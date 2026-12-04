@@ -44,7 +44,7 @@ To isolate whether this error stemmed from the solver setup or the geometry, a t
 ![Sharp Edge Cp Comparison](images/sharp_cp_comparison.png)
 
 ### Canonical 2D/3D Validation & Mesh Progression
-*Left: $C_L$ and $C_D$ vs. $\alpha$ matching Prandtl's Lifting-Line Theory. Right: `cfMesh` boundary-layer and wake refinement.*
+*Left: C_L and C_D vs. AOA matching Prandtl's Lifting-Line Theory.*
 ![Validation Plots](images/setup_validation_plots.png)
 
 ---
@@ -60,10 +60,6 @@ To isolate whether this error stemmed from the solver setup or the geometry, a t
 
 ## 5. Repository Structure
 ```text
-├── case_setup/          # Lightweight OpenFOAM templates (0/, constant/, system/)
-│   ├── 0/               # Boundary conditions (wall-modeled & wall-resolved)
-│   ├── constant/        # turbulenceProperties & transportProperties
-│   └── system/          # controlDict, fvSchemes (two-stage), fvSolution, meshDict
 ├── scripts/             # Python scripts for Cp extraction, GCI, and validation plots
 ├── docs/                # Full LaTeX report PDF
 └── images/              # ParaView contours, meshes, and Matplotlib figures
