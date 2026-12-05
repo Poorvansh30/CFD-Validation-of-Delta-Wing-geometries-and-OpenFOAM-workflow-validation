@@ -10,9 +10,9 @@
 This project investigates the low-speed aerodynamic characteristics of a $65^\circ$ swept delta wing using OpenFOAM. Initial steady-RANS simulations on a zero-radius sharp leading-edge wing (NASA TM-4645) revealed a counter-intuitive anomaly: lift was severely underpredicted at low angles of attack ($-30.4$ % at $\alpha = 6^\circ$), yet matched wind-tunnel data within $1\text{--}2.5\$ % at high angles of attack ($\alpha = 24^\circ\text{--}36^\circ$).
 
 To isolate whether this error stemmed from the solver setup or the geometry, a three-stage investigative workflow was executed:
-1. **Canonical Setup Validation:** Benchmarked `snappyHexMesh`, SALOME (NETGEN), and `cfMesh` on a 2D NACA 0012 airfoil (vs. Ladson experimental data) and 3D finite wings ($\text{AR} = 6, 8, 10$ vs. Prandtl's Lifting-Line Theory), complete with 3D Richardson Extrapolation and GCI.
+1. **Canonical Setup Validation:** Explored `snappyHexMesh`, SALOME (NETGEN), and `cfMesh` on a 2D NACA 0012 airfoil (vs. Ladson experimental data) and 3D finite wings ($\text{AR} = 6, 8, 10$ vs. Prandtl's Lifting-Line Theory), complete with 3D Richardson Extrapolation and GCI.
 2. **Blunt vs. Sharp Leading-Edge Isolation:** Applied the validated setup to an alternate $65^\circ$ delta wing with a finite $0.01\text{ in}$ blunt edge (University of Kansas benchmark), achieving **0--2% $C_L$ accuracy** across $\alpha = 3^\circ\text{--}24^\circ$.
-3. **Root-Cause Diagnosis:** Used spanwise $C_p$ comparisons to trace the sharp-edge suction-peak loss to octree surface staircasing and gradient-limiter damping at skewed leading-edge cells.
+3. **Root-Cause Diagnosis:** Used spanwise $C_p$ comparisons to trace the sharp-edge suction-peak loss. Potential reasons could be faceting of sharp leading edge due to mesh or action of filters like limited at non orthogonal cells and skewed cells near the leading edge. 
 
 ---
 
@@ -35,12 +35,12 @@ To isolate whether this error stemmed from the solver setup or the geometry, a t
 
 ## 3. Flow Physics & Diagnostic Visualizations
 
-### Vortex Breakdown Progression (Streamwise Vorticity Isosurfaces)
+### Vortex Breakdown Progression for blunt leading edge case (Streamwise Vorticity Isosurfaces)
 *Vorticity (Omega_x = 3000s^-1) isosurfaces at AOA = 18. 24 and 30 degrees, illustrating primary vortex core breakdown advancing upstream toward the apex.*
 ![Vortex Breakdown](images/vortex_breakdown.png)
 
 ### Sharp-Edge Suction-Peak Diagnosis ($C_p$ at $x/c = 0.40, 0.60$)
-*Comparison of CFD vs. experimental upper-surface $C_p$ at $\alpha = 13^\circ$, confirming underprediction of the primary vortex suction peak.*
+*Comparison of CFD vs. experimental upper-surface $C_p$ at $\alpha = 13^\circ$, for sharp leading edge case, showing underprediction of the primary vortex suction peak.*
 ![Sharp Edge Cp Comparison](images/sharp_cp_comparison.png)
 
 ### Canonical 2D/3D Validation & Mesh Progression
