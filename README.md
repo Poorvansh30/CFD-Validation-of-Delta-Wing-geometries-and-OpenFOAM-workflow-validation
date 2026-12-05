@@ -44,7 +44,7 @@ Comparison of CFD vs. experimental upper-surface $C_p$ at $\alpha = 13^\circ$, f
 ![Sharp Edge Cp Comparison](images/sharp_cp_comparison.png)
 
 ### Canonical 2D/3D Validation & Mesh Progression
-*Left: C_L and C_D vs. AOA matching Prandtl's Lifting-Line Theory.*
+Left: C_L and C_D vs. AOA matching Prandtl's Lifting-Line Theory.
 ![Validation Plots](images/setup_validation_plots.png)
 
 ---
@@ -53,8 +53,8 @@ Comparison of CFD vs. experimental upper-surface $C_p$ at $\alpha = 13^\circ$, f
 | Mesher | Strengths | Limitations |
 | :--- | :--- | :--- |
 | **`snappyHexMesh`** | Strict quality controls (`maxNonOrtho`, skewness); scriptable | Prism layers collapse on sharp leading/trailing edges |
-| **SALOME (NETGEN)** | Reliable viscous-layer extrusion; fine cell-count control | Slow generation (~15--20 min for 4M cells); tet-mesh instability |
-| **`cfMesh`** | 8--10$\times$ faster; robust inflation layers; script-driven | Octree staircasing on zero-radius edges; BL thickness capped by background cell size |
+| **SALOME (NETGEN)** | Reliable viscous-layer extrusion; fine cell-count control | Slow generation; tet-mesh instability |
+| **`cfMesh`** | 8--10$\times$ faster; robust inflation layers; script-driven | BL thickness capped by background cell size |
 
 ---
 
