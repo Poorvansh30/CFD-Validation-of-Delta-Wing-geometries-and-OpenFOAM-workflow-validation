@@ -36,7 +36,7 @@ To isolate whether this error stemmed from the solver setup or the geometry, a t
 ## 3. Flow Physics & Diagnostic Visualizations
 
 ### Vortex Breakdown Progression for blunt leading edge case (Streamwise Vorticity Isosurfaces)
-Vorticity (Omega_x = $3000s^-1$) isosurfaces at AOA = 18. 24 and 30 degrees, illustrating primary vortex core breakdown advancing upstream toward the apex. Also matches the Experimental observation that Vortex bursts near the Trailing edge at $\approx19^{\circ}$
+Vorticity (Omega_x = $3000s^{-1}$) isosurfaces at AOA = 18, 24 and 30 degrees, illustrating primary vortex core breakdown advancing upstream toward the apex. Also matches the Experimental observation that Vortex bursts near the Trailing edge at $\approx19^{\circ}$
 ![Vortex Breakdown](images/vortex_breakdown.png)
 
 ### Sharp-Edge Suction-Peak Diagnosis ($C_p$ at $x/c = 0.40, 0.60$)
@@ -44,7 +44,7 @@ Comparison of CFD vs. experimental upper-surface $C_p$ at $\alpha = 13^\circ$, f
 ![Sharp Edge Cp Comparison](images/sharp_cp_comparison.png)
 
 ### Canonical 2D/3D Validation & Mesh Progression
-Left: C_L and C_D vs. AOA matching Prandtl's Lifting-Line Theory.
+Left: $C_L$ and $C_D$ vs. AOA matching Prandtl's Lifting-Line Theory.
 ![Validation Plots](images/setup_validation_plots.png)
 
 ---
