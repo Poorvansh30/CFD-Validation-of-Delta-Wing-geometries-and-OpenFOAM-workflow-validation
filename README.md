@@ -60,6 +60,6 @@ To isolate whether this error stemmed from the solver setup or the geometry, a t
 
 ## 5. Repository Structure
 ```text
-├── scripts/             # Python scripts for Cp extraction, GCI, and validation plots
+├── scripts/             # Python scripts for Cp extraction, and validation plots
 ├── docs/                # Full LaTeX report PDF
 └── images/              # ParaView contours, meshes, and Matplotlib figures
