@@ -7,7 +7,7 @@
 ---
 
 ## 1. Project Overview
-This project investigates the low-speed aerodynamic characteristics of a $65^\circ$ swept delta wing using OpenFOAM. Initial steady-RANS simulations on a zero-radius sharp leading-edge wing (NASA TM-4645) revealed a counter-intuitive anomaly: lift was severely underpredicted at low angles of attack ($-30.4$ $\%$ at $\alpha = 6^\circ$), yet matched wind-tunnel data within $1\text{--}2.5\%$ at high angles of attack ($\alpha = 24^\circ\text{--}36^\circ$).
+This project investigates the low-speed aerodynamic characteristics of a $65^\circ$ swept delta wing using OpenFOAM. Initial steady-RANS simulations on a zero-radius sharp leading-edge wing (NASA TM-4645) revealed a counter-intuitive anomaly: lift was severely underpredicted at low angles of attack ($-30.4$ % at $\alpha = 6^\circ$), yet matched wind-tunnel data within $1\text{--}2.5\$ % at high angles of attack ($\alpha = 24^\circ\text{--}36^\circ$).
 
 To isolate whether this error stemmed from the solver setup or the geometry, a three-stage investigative workflow was executed:
 1. **Canonical Setup Validation:** Benchmarked `snappyHexMesh`, SALOME (NETGEN), and `cfMesh` on a 2D NACA 0012 airfoil (vs. Ladson experimental data) and 3D finite wings ($\text{AR} = 6, 8, 10$ vs. Prandtl's Lifting-Line Theory), complete with 3D Richardson Extrapolation and GCI.
