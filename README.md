@@ -54,7 +54,7 @@ Left: C_L and C_D vs. AOA matching Prandtl's Lifting-Line Theory.
 | :--- | :--- | :--- |
 | **`snappyHexMesh`** | Strict quality controls (`maxNonOrtho`, skewness); scriptable | Prism layers collapse on sharp leading/trailing edges |
 | **SALOME (NETGEN)** | Reliable viscous-layer extrusion; fine cell-count control | Slow generation; tet-mesh instability |
-| **`cfMesh`** | 8--10$\times$ faster; robust inflation layers; script-driven | BL thickness capped by background cell size |
+| **`cfMesh`** | 8--10x faster; robust inflation layers; script-driven | BL thickness capped by background cell size |
 
 ---
 
