@@ -40,7 +40,7 @@ To isolate whether this error stemmed from the solver setup or the geometry, a t
 ![Vortex Breakdown](images/vortex_breakdown.png)
 
 ### Sharp-Edge Suction-Peak Diagnosis ($C_p$ at $x/c = 0.40, 0.60$)
-*Comparison of CFD vs. experimental upper-surface $C_p$ at $\alpha = 13^\circ$, for sharp leading edge case, showing underprediction of the primary vortex suction peak.*
+Comparison of CFD vs. experimental upper-surface $C_p$ at $\alpha = 13^\circ$, for sharp leading edge case, showing underprediction of the primary vortex suction peak.
 ![Sharp Edge Cp Comparison](images/sharp_cp_comparison.png)
 
 ### Canonical 2D/3D Validation & Mesh Progression
